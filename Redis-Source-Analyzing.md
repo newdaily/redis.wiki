@@ -7,4 +7,7 @@
     * `dict.c` is an implementation of a non-blocking hash table which rehashes incrementally.
 * db.c
 * object.c
+* aof.c and rdb.c
+* networking.c
+* server.h sever.c
  
